@@ -35,10 +35,9 @@ REM  2. Save this file somewhere permanent, e.g. C:\Scripts\
 REM  3. In MusicBee: Preferences -> Tools -> "external application"
 REM       - application path: the full path to THIS .bat file
 REM       - parameters:       "<URL>"
-REM       - wait:             leave unticked (each file is fast and
-REM                            independent; dBpoweramp handles the
-REM                            source file deletion internally so
-REM                            there's no race condition to worry about)
+REM       - wait:             Tick (I found during testing that this if 
+REM                           not individual I was experienceing errors 
+REM                           but your experience may vary)
 REM  4. Right-click any track in MusicBee -> Send To -> [the name you
 REM     gave this tool] to convert it.
 REM
